@@ -9,7 +9,7 @@
   <br>
   <strong>SISTEMAS EMBARCADOS</strong>
   <br>
-  <strong>2022</strong>
+  <strong>2020</strong>
 </p>
 
 <p align="right">
@@ -169,6 +169,6 @@ Obrigado por consultar, divulgar ou contribuir.
 
 ## Direitos e licença
 
-Código e documentação com copyright 2022 do autor.
+Código e documentação com copyright 2020 do autor.
 
 Licenciado sob a MIT License. Veja o arquivo `LICENSE` para mais detalhes.
